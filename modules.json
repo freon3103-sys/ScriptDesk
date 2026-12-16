@@ -1,0 +1,20 @@
+{
+  "version": "0.01",
+  "updated_at": "2026-12-16",
+  "modules": [
+    {
+      "name": "schedule",
+      "version": "1.2",
+      "description": "Планировщик задач",
+      "download_url": "https://github.com/.../schedule_v1.2.zip",
+      "docs_url": "https://github.com/.../schedule/README.md"
+    },
+    {
+      "name": "novostroyki",
+      "version": "2.1",
+      "description": "Новостройки",
+      "download_url": "https://github.com/.../novostroyki_v2.1.zip",
+      "docs_url": "https://github.com/.../novostroyki/README.md"
+    }
+  ]
+}
